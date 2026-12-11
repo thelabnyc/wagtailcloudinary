@@ -1333,7 +1333,7 @@ dev = [
     { name = "tox", specifier = "==4.67.21" },
     { name = "tox-uv", specifier = ">=1.37.12" },
 ]
-test = [{ name = "psycopg", extras = ["binary"], specifier = ">=3.3.9" }]
+test = [{ name = "psycopg", extras = ["binary"], specifier = ">=3.3.10" }]
 
 [[package]]
 name = "wcwidth"
