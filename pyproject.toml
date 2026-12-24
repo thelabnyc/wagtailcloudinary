@@ -8,7 +8,7 @@ version = "2.4.0"
 description = "Cloudinary support for Wagtail CMS"
 readme = "README.md"
 dependencies = [
-    "cloudinary (>=1.48.0,<1.49)",
+    "cloudinary (>=1.49.0,<1.50)",
     "python-dateutil (>=4.0.0)",
     "wagtail (>=7.4)",
 ]
